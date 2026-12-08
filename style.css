@@ -47,17 +47,10 @@ a {
   border: 1.5px solid #111;
   padding: 4px 14px;
   margin-top: -2px;
-  transform: rotate(var(--tilt));
-  transition: transform 0.2s;
-}
-
-.menu a:nth-child(3) {
-  border-radius: 20px;
 }
 
 .menu a:hover {
   background-color: #d8f04a;
-  transform: rotate(0deg) translateX(8px);
 }
 
 .name {
@@ -88,20 +81,11 @@ h1 {
 
 .drag {
   position: absolute;
-  left: var(--x);
-  top: var(--y);
-  transform: rotate(var(--tilt));
   cursor: grab;
   user-select: none;
-  transition: transform 0.2s;
-}
-
-.drag:hover {
-  transform: rotate(var(--tilt)) scale(1.05);
 }
 
 .card {
-  width: var(--w);
   display: block;
   text-decoration: none;
   filter: drop-shadow(3px 6px 8px rgba(0, 0, 0, 0.18));
@@ -115,8 +99,83 @@ h1 {
 }
 
 .thing {
-  width: var(--w);
   filter: drop-shadow(3px 6px 6px rgba(0, 0, 0, 0.2));
+}
+
+.sticky {
+  left: 16%;
+  top: 40%;
+  transform: rotate(-4deg);
+}
+
+.card-bag {
+  left: 28%;
+  top: 52%;
+  width: 300px;
+  transform: rotate(-8deg);
+}
+
+.card-dumplings {
+  left: 4%;
+  top: 72%;
+  width: 260px;
+  transform: rotate(6deg);
+}
+
+.card-house {
+  left: 66%;
+  top: 34%;
+  width: 340px;
+  transform: rotate(7deg);
+}
+
+.card-fuji {
+  left: 56%;
+  top: 70%;
+  width: 260px;
+  transform: rotate(-5deg);
+}
+
+.card-leftovers {
+  left: 78%;
+  top: 72%;
+  width: 280px;
+  transform: rotate(-12deg);
+}
+
+.keys {
+  left: 46%;
+  top: 42%;
+  width: 110px;
+  transform: rotate(20deg);
+}
+
+.airpods {
+  left: 86%;
+  top: 12%;
+  width: 90px;
+  transform: rotate(-10deg);
+}
+
+.lipgloss {
+  left: 30%;
+  top: 86%;
+  width: 80px;
+  transform: rotate(35deg);
+}
+
+.hairtie {
+  left: 52%;
+  top: 92%;
+  width: 70px;
+  transform: rotate(0deg);
+}
+
+.waterbottle {
+  left: 94%;
+  top: 42%;
+  width: 60px;
+  transform: rotate(14deg);
 }
 
 .tag {
@@ -200,7 +259,6 @@ main {
   border: 1.5px solid #111;
   border-radius: 20px;
   padding: 4px 14px;
-  transform: rotate(var(--tilt));
 }
 
 h2 {
@@ -234,14 +292,11 @@ h2 {
   flex: 1;
   max-width: 620px;
   position: relative;
-  transform: rotate(var(--tilt));
-  transition: transform 0.25s;
   filter: drop-shadow(3px 6px 8px rgba(0, 0, 0, 0.15));
 }
 
-.pics a:hover,
-.pics .before:hover {
-  transform: rotate(0deg) translateY(-8px);
+.pics a:hover img {
+  outline: 3px solid #d8f04a;
 }
 
 .pics img {
@@ -317,10 +372,15 @@ footer {
     position: relative;
     left: auto;
     top: auto;
+    transform: rotate(0deg);
   }
 
   .card {
     width: 44%;
+  }
+
+  .thing {
+    width: 60px;
   }
 
   .sticky {
@@ -336,9 +396,6 @@ footer {
     white-space: nowrap;
   }
 
-  .thing {
-    width: calc(var(--w) * 0.6);
-  }
 
   .down {
     display: none;
